@@ -1,0 +1,7 @@
+# third-party reference PDFs - not part of the site, do not publish
+*.pdf
+# local tooling / OS files
+.claude/
+.vscode/
+Thumbs.db
+.DS_Store

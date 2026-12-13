@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevOps Hub · Interview Command Center</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♾️</text></svg>">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-cloud="aws">
+  <div class="bg-grid"></div>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo"><span>♾️</span></div>
+        <div><h1>DevOps Hub</h1><small>Interview Command Center</small></div>
+      </div>
+      <div>
+        <div class="nav-label" style="padding-top:0">Cloud <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd></div>
+        <div class="cloud-switch" id="cloudSwitch">
+          <button data-c="aws">AWS</button>
+          <button data-c="gcp">GCP</button>
+          <button data-c="azure">AZURE</button>
+        </div>
+      </div>
+      <nav class="nav" id="nav"></nav>
+      <div class="side-progress" id="sideProgress"></div>
+    </aside>
+    <main class="main" id="main"></main>
+  </div>
+
+  <!-- engine -->
+  <script src="js/engine.js"></script>
+  <!-- data -->
+  <script src="js/data/services.js"></script>
+  <script src="js/data/architectures.js"></script>
+  <script src="js/data/labs.js"></script>
+  <script src="js/data/pipeline.js"></script>
+  <script src="js/data/qb-core.js"></script>
+  <script src="js/data/qb-containers.js"></script>
+  <script src="js/data/qb-delivery.js"></script>
+  <script src="js/data/qb-cloud.js"></script>
+  <script src="js/data/glossary.js"></script>
+  <script src="js/data/errors.js"></script>
+  <script src="js/data/scenarios.js"></script>
+  <script src="js/data/topics.js"></script>
+  <!-- app -->
+  <script src="js/app.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/qb.js"></script>
+  <script src="js/learn.js"></script>
+</body>
+</html>
